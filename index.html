@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книжковий Рай</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img class="nav-logo" src="img/logo.png" alt="Логотип Книжковий Рай">
+                <span>Книжковий Рай</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#collection">Колекція</a></li>
+                <li><a href="#subscribe">Спільнота</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <span class="hero-badge">Сучасна читальня та бібліотека</span>
+            <h1 class="hero-title">Книжковий Рай</h1>
+            <p class="hero-subtitle">Відкрий для себе наступну чудову книгу у затишній атмосфері</p>
+            <a class="hero-button" href="#collection">Переглянути колекцію</a>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <strong>5 000+</strong>
+                    <span>Книг у фонді</span>
+                </div>
+                <div class="stat-item">
+                    <strong>120+</strong>
+                    <span>Новинок щомісяця</span>
+                </div>
+                <div class="stat-item">
+                    <strong>Щодня</strong>
+                    <span>Затишна читальня</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-info">
+                <span class="section-tag">Ласкаво просимо</span>
+                <h2 class="section-heading">Про нашу бібліотеку</h2>
+                <p class="about-text">
+                    Ласкаво просимо до нашої бібліотеки, де ви знайдете широкий вибір книг для будь-якого віку та вподобань. Приходьте, обирайте улюблені видання та насолоджуйтеся читанням у спокійній, теплій атмосфері.
+                </p>
+                <div class="founder-card">
+                    <span class="founder-name">Іван Іваненко</span>
+                    <span class="founder-role">Засновник Книжкового Раю</span>
+                </div>
+            </div>
+            <div class="about-image-wrap">
+                <img src="img/library.jpeg" alt="Інтер'єр бібліотеки Книжковий Рай" class="about-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="collection-section" id="collection">
+        <div class="collection-header">
+            <span class="section-tag">Рекомендовані книги</span>
+            <h2 class="section-heading">Наша колекція</h2>
+        </div>
+
+        <div class="books-grid">
+            <article class="book-card">
+                <span class="book-genre">Казка-притча</span>
+                <img src="img/book1.png" alt="Маленький принц" class="book-cover">
+                <h3 class="book-title">Маленький принц</h3>
+                <p class="book-author">Антуан де Сент-Екзюпері</p>
+                <div class="book-footer">
+                    <span class="book-price">150 грн</span>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <span class="book-genre">Класика</span>
+                <img src="img/book2.png" alt="Ромео і Джульєтта" class="book-cover">
+                <h3 class="book-title">Ромео і Джульєтта</h3>
+                <p class="book-author">Вільям Шекспір</p>
+                <div class="book-footer">
+                    <span class="book-price">180 грн</span>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <span class="book-genre">Пригоди</span>
+                <img src="img/book3.png" alt="Дон Кіхот" class="book-cover">
+                <h3 class="book-title">Дон Кіхот</h3>
+                <p class="book-author">Мігель де Сервантес</p>
+                <div class="book-footer">
+                    <span class="book-price">220 грн</span>
+                </div>
+            </article>
+
+            <article class="book-card">
+                <span class="book-genre">Поезія</span>
+                <img src="img/book4.png" alt="Кобзар" class="book-cover">
+                <h3 class="book-title">Кобзар</h3>
+                <p class="book-author">Тарас Шевченко</p>
+                <div class="book-footer">
+                    <span class="book-price">250 грн</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer" id="subscribe">
+        <div class="footer-container">
+            <div class="footer-info">
+                <span class="section-tag light">Книжковий Рай</span>
+                <h2 class="footer-heading">Приєднуйтесь до нашої спільноти</h2>
+                <p class="footer-desc">
+                    Підпишіться на нашу розсилку, щоб першими отримувати новини про надходження книг, літературні вечори та спеціальні пропозиції.
+                </p>
+                <p class="footer-contact">Телефон для довідок: <strong>(+380) 123-456-789</strong></p>
+            </div>
+
+            <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Дякуємо за підписку!');">
+                <div class="form-group">
+                    <label for="name">Ім'я</label>
+                    <input type="text" id="name" placeholder="Введіть ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Електронна пошта</label>
+                    <input type="email" id="email" placeholder="example@mail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" placeholder="+380 ..." required>
+                </div>
+                <button class="subscribe-btn" type="submit">Підписатися</button>
+            </form>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Книжковий Рай • Виконав: <strong>Станіслав</strong></p>
+        </div>
+    </footer>
+</body>
+</html>
